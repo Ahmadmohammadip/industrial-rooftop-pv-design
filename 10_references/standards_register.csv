@@ -1,0 +1,10 @@
+standard,edition_known,subject,clause_read,used_as,open_question
+EREC G99,"Issue 2, March 2025",Connection of generation in Great Britain,Section 4.1 definitions (automated reader),Type A route below 1 MW,How the network operator sets Registered Capacity: nominal 800 kW or maximum 880 kW
+EREC G100,not checked,Export limitation schemes,none,Named as the route for an export cap,Edition and fail-safe requirements
+IEC/TS 62548 and IEC 62548-1,"2013; 2023 with amendment 2025",PV array design,Clause 6.1.1 extract only,1000 V building cap,Whether the 2023 edition keeps the cap; current and voltage factors
+BS 7671,2018 with later amendments,LV installations,none,Cable factors and earthing left open,"Grouping and ambient factors, adiabatic constant, disconnection times"
+EN 50618,2014,PV cables,Tables A.3 and A.4 through manufacturer copies,DC cable rating,Grouping of many string circuits
+BS 5467,current edition not checked,Armoured cable,Manufacturer datasheet,AC feeder rating,none
+IEC 60909,not checked,Short-circuit calculation,none,Simple transformer-impedance method,"Voltage factor, upstream network and motor contribution"
+BS EN 62305,not checked,Lightning protection,none,Concept only,Risk assessment and separation distance
+BS EN IEC 62446-1,not checked,PV documentation and tests,none,Commissioning list,none

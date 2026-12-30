@@ -1,0 +1,125 @@
+{
+  "run_id": "P01-9177a7f31f",
+  "pvsyst_version": "8.1.8",
+  "designs": {
+    "south": {
+      "checks": [
+        {
+          "quantity": "GlobHor",
+          "pvsyst": 1026.1,
+          "study": 1026.0592221,
+          "difference": 3.9742247934348995e-05,
+          "limit": 0.02,
+          "passed": true
+        },
+        {
+          "quantity": "GlobInc",
+          "pvsyst": 1116.8,
+          "study": 1107.1569641341957,
+          "difference": 0.008709727868934314,
+          "limit": 0.03,
+          "passed": true
+        },
+        {
+          "quantity": "specific_yield",
+          "pvsyst": 966.1254253767623,
+          "study": 955.8762740733595,
+          "difference": 0.010722257243322098,
+          "limit": 0.05,
+          "passed": true
+        }
+      ],
+      "yield_before_hidden_clipping": {
+        "pvsyst": 966.1254253767623,
+        "study": 956.4647074682168,
+        "difference": 0.010100443678803028
+      },
+      "losses": {
+        "row_shading": [
+          -0.0076,
+          -0.0031919555248712816
+        ],
+        "reflection": [
+          -0.0271,
+          -0.04906775812888409
+        ],
+        "low_light": [
+          -0.0245,
+          0.0
+        ],
+        "temperature": [
+          -0.0139,
+          -0.02146233357067462
+        ],
+        "inverter_efficiency": [
+          -0.0174,
+          -0.016000000000000125
+        ],
+        "ac_cable": [
+          -0.006,
+          -0.005775981240019323
+        ]
+      }
+    },
+    "east_west_full": {
+      "checks": [
+        {
+          "quantity": "GlobHor",
+          "pvsyst": 1026.1,
+          "study": 1026.0592221,
+          "difference": 3.9742247934348995e-05,
+          "limit": 0.02,
+          "passed": true
+        },
+        {
+          "quantity": "GlobInc",
+          "pvsyst": 1020.2,
+          "study": 1018.2250665486916,
+          "difference": 0.0019395843966034665,
+          "limit": 0.03,
+          "passed": true
+        },
+        {
+          "quantity": "specific_yield",
+          "pvsyst": 883.2308377896612,
+          "study": 861.2757701077888,
+          "difference": 0.025491333256855375,
+          "limit": 0.05,
+          "passed": true
+        }
+      ],
+      "yield_before_hidden_clipping": {
+        "pvsyst": 883.2308377896612,
+        "study": 876.7108919023882,
+        "difference": 0.007436825466061281
+      },
+      "losses": {
+        "row_shading": [
+          0.0,
+          -0.0021271194405680927
+        ],
+        "reflection": [
+          -0.0344,
+          -0.05592348063503649
+        ],
+        "low_light": [
+          -0.0276,
+          0.0
+        ],
+        "temperature": [
+          -0.0102,
+          -0.017068016801602193
+        ],
+        "inverter_efficiency": [
+          -0.0164,
+          -0.016000000000000014
+        ],
+        "ac_cable": [
+          -0.0071,
+          -0.006709774690208281
+        ]
+      }
+    }
+  },
+  "passed": true
+}

@@ -1,0 +1,6 @@
+.venv/
+__pycache__/
+.pytest_cache/
+.env
+*.lic
+02_input_data/cams_*.csv

@@ -1,0 +1,158 @@
+# P01 design basis. Every value carries a status: SOURCED (see 10_references/sources.csv), ASSUMED or DERIVED.
+meta: {project: P01, dataset_version: 0.4.0, revision: D, seed: 20261227}
+site:                       # hypothetical site, not a real building
+  latitude: 53.0            # ASSUMED, East Midlands, consistent with the irradiation reference station
+  longitude: -1.25          # ASSUMED
+  altitude_m: 60            # ASSUMED
+  local_tz: Europe/London
+  year: 2025                # calendar only; the weather year is placed on it
+  albedo: 0.2               # ASSUMED
+weather:
+  source: cams              # SOURCED S21. Options: synthetic | cams | pvgis_hourly | epw   (file sources: set file)
+  file: 02_input_data/cams_53.0_-1.25_2016-2025.csv.gz     # path relative to the repository root; .gz is read directly
+  file_year: null           # year to use from a multi-year file; null with cams takes the year nearest the long-term mean and scales it to that mean
+  sun_offset_min: 30        # minutes after the stamp at which the sun position is evaluated (PVGIS SARAH: see file header)
+  calibrate_diffuse: true   # scale the Erbs split so monthly beam and diffuse both match 02_input_data/irradiation_reference.csv (CAMS ten-year means)
+  published_annual_kwh_m2: {horizontal: 947.5, south_30deg: 1093.7}     # SOURCED S01, annual totals for 2002 to 2011, comparison only
+  published_test_system_kwh_per_kwp: 904.4   # DERIVED in revision C from the monthly table behind S01, which is not redistributed here
+roof:                       # ASSUMED flat roof, long side east-west, origin at south-west corner, metres
+  width_ew_m: 120.0
+  depth_ns_m: 75.0
+  edge_setback_m: 1.5
+  obstruction_clearance_m: 0.6
+  corridors_ew_m: [[36.9, 38.1]]         # y range kept clear across the full width (access)
+  corridors_ns_m: [[59.4, 60.6]]         # x range kept clear across the full depth (access)
+  obstructions:             # name, x, y, width, depth
+    - [HVAC-1, 12.0, 58.0, 8.0, 5.0]
+    - [HVAC-2, 98.0, 58.0, 8.0, 5.0]
+    - [Rooflight-1, 25.0, 15.0, 12.0, 2.0]
+    - [Rooflight-2, 80.0, 15.0, 12.0, 2.0]
+    - [Stair-core, 56.0, 68.0, 6.0, 5.0]
+    - [INV-W, 27.0, 38.1, 6.0, 1.0]        # inverter frames, front access from the east-west corridor
+    - [INV-E, 87.0, 38.1, 6.0, 1.0]
+  obstruction_height_m: {HVAC-1: 2.0, HVAC-2: 2.0, Rooflight-1: 0.3, Rooflight-2: 0.3, Stair-core: 3.0, INV-W: 1.2, INV-E: 1.2}  # ASSUMED
+  module_centre_height_m: 0.25             # ASSUMED ballasted system
+  lv_riser_xy_m: [59.0, 68.0]              # cables leave the roof through the stair core to the ground-floor LV room
+module:                     # JA Solar JAM72S30-550/MR, STC, SOURCED S02
+  name: JAM72S30-550/MR
+  pmax_w: 550.0
+  voc_v: 49.90
+  vmp_v: 41.96
+  isc_a: 14.00
+  imp_a: 13.11
+  alpha_isc_per_k: 0.00045
+  beta_voc_per_k: -0.00275
+  gamma_pmax_per_k: -0.0035
+  length_m: 2.278
+  width_m: 1.134
+  max_series_fuse_a: 25.0
+inverter:                   # Huawei SUN2000-100KTL-M2, SOURCED S03
+  name: SUN2000-100KTL-M2
+  p_ac_nom_w: 100000.0
+  p_ac_max_w: 110000.0
+  v_dc_max_v: 1100.0
+  v_mppt_min_v: 200.0
+  v_mppt_max_v: 1000.0
+  n_mppt: 10
+  strings_per_mppt_max: 2
+  i_mppt_max_a: 30.0
+  i_input_max_a: 20.0
+  i_sc_mppt_max_a: 40.0
+  eta_euro: 0.984
+  i_ac_nom_a: 144.4
+  i_ac_max_a: 160.4
+  v_ac_v: 400.0
+rejected_inverter_i_mppt_max_a: 26.0     # SUN2000-100KTL-M1, SOURCED S04, comparison only
+strings:
+  modules_per_string: 17    # DERIVED: longest string under the building cap at t_cell_min_c
+  target_dc_kwp: 1000.0
+  t_cell_min_c: -17.8       # SOURCED S07: Sutton Bonington, 24 Feb 1947, about 16 km from Nottingham. Watnall record is -13.3
+  t_cell_max_c: 70.0        # ASSUMED, roof-mounted worst case
+  isc_design_factor: 1.25   # ASSUMED, verify against the applicable PV array standard
+  v_building_limit_v: 1000.0  # SOURCED S08: IEC 62548 ed. 1.0 clause 6.1.1 text seen in a public extract; check the edition in force
+array:
+  tilt_deg: 10.0            # ASSUMED ballasted system
+  south_noon_shade_free_day: "12-21"     # row gap set so rows do not shade at solar noon on this day
+  ew_ridge_gap_m: 0.05
+  ew_valley_gap_m: 0.25
+  max_plant_shade_share: 0.10            # ASSUMED: positions losing more annual beam energy than this to rooftop plant stay empty
+losses:                     # ASSUMED, applied once each at the stated boundary
+  soiling: 0.02
+  lid: 0.015
+  mismatch: 0.01
+  u_c_w_m2k: 20.0           # PVsyst-form constant heat-loss factor, semi-ventilated roof
+cables:
+  rho20_cu_ohm_mm2_per_m: 0.0172414      # annealed copper, IACS definition
+  alpha_cu_per_k: 0.00393
+  stranding_allowance: 1.10 # ASSUMED, so results are not optimistic against published maximum resistances
+  t_conductor_c: 90.0
+  dc_string_mm2: 6.0
+  route_slack: 1.10         # ASSUMED on rectilinear roof routes
+  dc_termination_m: 3.0     # ASSUMED per string, one way
+  dc_containment_m_per_string: 2.6       # ASSUMED
+  ac_drop_and_indoor_m: 18.0             # ASSUMED: 8 m riser plus 10 m inside the LV room
+  ac_reactance_ohm_per_km: 0.08          # ASSUMED
+  ac_ratings_a: {50: 197, 70: 251, 95: 304, 120: 353, 150: 406, 185: 463}  # SOURCED S09: BS 5467 3/4-core, free air or perforated tray, 30 degC air, 90 degC conductor
+  ac_ambient_factor: 0.91   # ASSUMED 40 degC roof air, XLPE; confirm in the licensed table
+  ac_group_factor: 0.77     # ASSUMED four touching cables on one perforated tray, two separate trays; confirm
+  dc_rating_a: 57.0         # SOURCED S10: EN 50618 6 mm2, two loaded cables touching on a surface, 60 degC air
+  dc_ambient_factor: 0.92   # SOURCED S10: 70 degC air under modules
+  dc_group_factor: 0.45     # ASSUMED up to 12 string circuits bunched per containment; confirm
+  ac_vdrop_limit: 0.015     # illustrative internal target, not a code limit
+  dc_vdrop_limit: 0.015     # illustrative internal target, not a code limit
+dcac_sweep_inverters: [6, 7, 8, 9, 10]
+baseline_inverters: 8
+full_roof:                  # third design: east-west modules on every usable position, no 1 MWp target
+  inverters: 9              # five on the west frame, four on the east frame; 990 kW maximum stays below 1 MW
+  inverter_sweep: [8, 9, 10]
+  west_frame: [INV-W, 26.25, 38.1, 7.5, 1.0]               # longer frame for five inverters
+  ac_group_factor: 0.75     # ASSUMED five touching cables on one tray; confirm
+export_caps_kw: [0, 100, 200, 300, 400]     # export-limit cases in addition to unrestricted export
+protection:
+  ac_breaker_a: 200         # MCCB per inverter feeder
+  main_breaker_a: 1600      # PV switchboard incomer
+  switchgear_icu_ka: 50
+  transformer_kva: 1600     # ASSUMED existing 11/0.4 kV unit
+  transformer_z: 0.06       # ASSUMED
+  voltage_factor_c: 1.10    # ASSUMED maximum-fault voltage factor, IEC 60909 method; clause not read
+  inverter_fault_multiple: 1.1            # ASSUMED share of rated current
+  clearing_time_s: 0.05     # ASSUMED total clearing time in the instantaneous region; the study reports the longest time the cable allows
+  k_xlpe_cu: 143            # ASSUMED adiabatic constant, copper with 90 degC thermosetting insulation; confirm in the licensed table
+uncertainty:                # one standard deviation, share of annual energy
+  irradiation_data: 0.04    # ASSUMED long-term bias; CAMS is about 2 % high at Camborne (S22) and 8 % above the CIBSE table (S01)
+  energy_model: 0.03        # ASSUMED transposition, temperature and inverter model
+  losses: 0.02              # ASSUMED soiling, mismatch and availability
+  interannual: 0.04         # ASSUMED; replaced by the measured spread when a multi-year file is loaded
+structure:                  # for the structural engineer only; no roof check is made in this study
+  module_mass_kg: 28.6      # ASSUMED, typical for this module size; recheck on the datasheet
+  mounting_ballast_kg_per_m2: [12.0, 25.0]                 # ASSUMED range per square metre of module, depends on wind design
+load:                       # synthetic two-shift plant, ASSUMED
+  base_kw: 220.0
+  shift_kw: 780.0
+  saturday_fraction: 0.45
+  noise_sigma: 0.05
+finance:                    # GBP, nominal, base year 2026, excluding VAT
+  horizon_years: 25
+  discount_rate: 0.08       # ASSUMED nominal, after tax
+  opex_gbp_per_kwp: 12.0    # ASSUMED year-1 maintenance, cleaning, monitoring and insurance
+  opex_growth: 0.025        # ASSUMED
+  import_price_growth: 0.02 # ASSUMED nominal, about zero in real terms
+  export_price_growth: 0.0  # ASSUMED
+  degradation: 0.0055       # ASSUMED per year after the first; typical linear warranty slope
+  inverter_replacement_year: 13            # ASSUMED
+  inverter_replacement_share: 0.70         # ASSUMED share of the initial supply cost, in replacement-year money
+  tax_rate: 0.25            # SOURCED S13 main corporation tax rate
+  first_year_allowance: 1.0 # SOURCED S13: annual investment allowance covers up to GBP 1m of solar; assumed unused by the owner
+  avoidable_share: 0.85     # ASSUMED: share of the average delivered price that falls when import falls
+  cases:                    # delivered price is an average that includes standing and network charges
+    low:  {delivered_p_per_kwh: 18.50, export_p_per_kwh: 3.00}   # SOURCED S11 manufacturing average excluding CCL; S12 lowest business tariff
+    base: {delivered_p_per_kwh: 24.91, export_p_per_kwh: 5.05}   # SOURCED S11 medium band Q3 2026; S12 average of untied tariffs
+    high: {delivered_p_per_kwh: 29.18, export_p_per_kwh: 8.00}   # SOURCED S11 small/medium band; export ASSUMED from the PPA range
+module_options:
+  - {name: JA JAM72S30-550/MR, pmax_w: 550, voc_v: 49.90, vmp_v: 41.96, isc_a: 14.00, imp_a: 13.11, beta: -0.00275, fuse_a: 25, area_m2: 2.583}      # S02
+  - {name: LONGi LR5-72HPH-550M, pmax_w: 550, voc_v: 49.80, vmp_v: 41.95, isc_a: 13.98, imp_a: 13.12, beta: -0.00265, fuse_a: 25, area_m2: 2.556}   # S14, fuse rating ASSUMED
+  - {name: Trina TSM-550DE19, pmax_w: 550, voc_v: 37.90, vmp_v: 31.60, isc_a: 18.52, imp_a: 17.40, beta: -0.0025, fuse_a: 30, area_m2: 2.613}       # S15
+inverter_options:
+  - {name: Huawei SUN2000-100KTL-M2, n_mppt: 10, i_mppt_a: 30, i_input_a: 20, isc_mppt_a: 40, v_max: 1100, v_min: 200, v_mppt_max: 1000}   # S03
+  - {name: Huawei SUN2000-100KTL-M1, n_mppt: 10, i_mppt_a: 26, i_input_a: 20, isc_mppt_a: 40, v_max: 1100, v_min: 200, v_mppt_max: 1000}   # S04, input limit ASSUMED
+  - {name: Sungrow SG110CX, n_mppt: 9, i_mppt_a: 26, i_input_a: 30, isc_mppt_a: 40, v_max: 1100, v_min: 200, v_mppt_max: 1000}             # S16

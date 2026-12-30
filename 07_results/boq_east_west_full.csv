@@ -1,0 +1,21 @@
+item,description,unit,rate_gbp,basis,quantity,amount_gbp
+B01,PV module 550 W (supply),each,72.0,ASSUMED about 0.13 GBP/W,2448.0,176256.0
+B02,Ballasted mounting system 10 degree (supply and fix),module,42.0,ASSUMED,2448.0,102816.0
+B03,Module installation labour,module,24.0,ASSUMED,2448.0,58752.0
+B04,Inverter 100 kW with DC switch and surge devices (supply),each,4800.0,ASSUMED,9.0,43200.0
+B05,Inverter installation and frame,each,900.0,ASSUMED,9.0,8100.0
+B06,DC solar cable 6 mm2 single core installed,m,1.9,ASSUMED,11163.0,21209.7
+B07,DC connector pair,pair,4.5,ASSUMED,288.0,1296.0
+B08,DC containment (tray and trunking),m,28.0,ASSUMED,374.0,10472.0
+B09,AC feeder 4-core copper XLPE SWA installed,m,62.0,ASSUMED for 95 mm2,744.0,46128.0
+B10,AC cable tray and riser containment,m,45.0,ASSUMED,168.0,7560.0
+B11,PV switchboard 1600 A with feeder breakers and metering,lot,38000.0,ASSUMED,1.0,38000.0
+B12,G99 interface protection relay and commissioning witness tests,lot,14000.0,ASSUMED,1.0,14000.0
+B13,Earthing and bonding and lightning interface works,lot,16000.0,ASSUMED,1.0,16000.0
+B14,Monitoring and communications,lot,9000.0,ASSUMED,1.0,9000.0
+B15,Access scaffolding cranage and edge protection,lot,45000.0,ASSUMED,1.0,45000.0
+B16,Structural survey roof condition survey and wind design,lot,12000.0,ASSUMED,1.0,12000.0
+B17,Network application and connection works allowance,lot,35000.0,ASSUMED,1.0,35000.0
+B18,Design management and commissioning,percent of B01-B17,8.0,ASSUMED,1.0,51583.18
+B19,Contractor margin and preliminaries,percent of B01-B17,10.0,ASSUMED,1.0,64478.97
+B20,Client contingency,percent of B01-B19,7.5,ASSUMED,1.0,57063.89

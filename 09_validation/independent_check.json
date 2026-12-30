@@ -1,0 +1,691 @@
+{
+  "run_id": "P01-9177a7f31f",
+  "all_passed": true,
+  "count": 68,
+  "checks": [
+    {
+      "check": "Cold string Voc, 17 modules at -17.8 degC",
+      "study": 948.1449099999999,
+      "independent": 948.14491,
+      "unit": "V",
+      "deviation": -1.1990449616147392e-16,
+      "tolerance": 0.001,
+      "absolute": false,
+      "passed": true
+    },
+    {
+      "check": "Cold string Voc, 17 modules at -15 degC",
+      "study": 941.6129999999998,
+      "independent": 941.6129999999999,
+      "unit": "V",
+      "deviation": -1.2073626608980126e-16,
+      "tolerance": 0.001,
+      "absolute": false,
+      "passed": true
+    },
+    {
+      "check": "Cold string Voc, 18 modules at -15 degC",
+      "study": 997.0019999999998,
+      "independent": 997.002,
+      "unit": "V",
+      "deviation": -1.1402869575147897e-16,
+      "tolerance": 0.001,
+      "absolute": false,
+      "passed": true
+    },
+    {
+      "check": "Cold string Voc, 19 modules at -15 degC",
+      "study": 1052.3909999999998,
+      "independent": 1052.3909999999998,
+      "unit": "V",
+      "deviation": 0.0,
+      "tolerance": 0.001,
+      "absolute": false,
+      "passed": true
+    },
+    {
+      "check": "Hot string Vmp",
+      "study": 608.342875,
+      "independent": 608.342875,
+      "unit": "V",
+      "deviation": 0.0,
+      "tolerance": 0.001,
+      "absolute": false,
+      "passed": true
+    },
+    {
+      "check": "Transformer fault level at 400 V",
+      "study": 42.33901974057257,
+      "independent": 42.33901992558956,
+      "unit": "kA",
+      "deviation": -4.369893163583033e-09,
+      "tolerance": 0.001,
+      "absolute": false,
+      "passed": true
+    },
+    {
+      "check": "AC feeder voltage drop, longest, south",
+      "study": 5.932818179546961,
+      "independent": 5.932818153621179,
+      "unit": "V",
+      "deviation": 4.369893168861621e-09,
+      "tolerance": 0.001,
+      "absolute": false,
+      "passed": true
+    },
+    {
+      "check": "AC feeder derated rating, south",
+      "study": 213.0128,
+      "independent": 213.0128,
+      "unit": "A",
+      "deviation": 0.0,
+      "tolerance": 0.001,
+      "absolute": false,
+      "passed": true
+    },
+    {
+      "check": "Total fault level, south",
+      "study": 43.75053974057257,
+      "independent": 43.750539925589564,
+      "unit": "kA",
+      "deviation": -4.228907666975413e-09,
+      "tolerance": 0.001,
+      "absolute": false,
+      "passed": true
+    },
+    {
+      "check": "Longest clearing time for 95 mm2, south",
+      "study": 0.09641674264527535,
+      "independent": 0.09641674182980033,
+      "unit": "s",
+      "deviation": 8.457815576083814e-09,
+      "tolerance": 0.001,
+      "absolute": false,
+      "passed": true
+    },
+    {
+      "check": "Schedule totals the installed modules, south",
+      "study": 1683.0,
+      "independent": 1683.0,
+      "unit": "modules",
+      "deviation": 0.0,
+      "tolerance": 0,
+      "absolute": true,
+      "passed": true
+    },
+    {
+      "check": "MPPTs with more than 2 strings or mixed facings, south",
+      "study": 0.0,
+      "independent": 0.0,
+      "unit": "MPPTs",
+      "deviation": 0.0,
+      "tolerance": 0,
+      "absolute": true,
+      "passed": true
+    },
+    {
+      "check": "Nominal plane-of-array energy, south",
+      "study": 1024.8398438508184,
+      "independent": 1024.060005241574,
+      "unit": "MWh",
+      "deviation": 0.0007615165178338789,
+      "tolerance": 0.02,
+      "absolute": false,
+      "passed": true
+    },
+    {
+      "check": "Whole loss chain to the LV panel, south",
+      "study": 885.3515564679549,
+      "independent": 884.5563736534859,
+      "unit": "MWh",
+      "deviation": 0.000898962280023599,
+      "tolerance": 0.02,
+      "absolute": false,
+      "passed": true
+    },
+    {
+      "check": "Self-used energy from the hourly file, south",
+      "study": 834.4833803732092,
+      "independent": 834.483379,
+      "unit": "MWh",
+      "deviation": 1.6455800681340143e-09,
+      "tolerance": 0.001,
+      "absolute": false,
+      "passed": true
+    },
+    {
+      "check": "Closure: available = self-use + export + curtailed, south",
+      "study": 0.0,
+      "independent": 0.0,
+      "unit": "MWh",
+      "deviation": 0.0,
+      "tolerance": 0.001,
+      "absolute": true,
+      "passed": true
+    },
+    {
+      "check": "Closure: demand = self-use + import, south",
+      "study": 0.0,
+      "independent": 0.0,
+      "unit": "MWh",
+      "deviation": 0.0,
+      "tolerance": 0.001,
+      "absolute": true,
+      "passed": true
+    },
+    {
+      "check": "Capital cost from the bill of quantities, south",
+      "study": 657348.3702,
+      "independent": 657348.37,
+      "unit": "GBP",
+      "deviation": 3.042526894825802e-10,
+      "tolerance": 0.001,
+      "absolute": false,
+      "passed": true
+    },
+    {
+      "check": "Net present value, south, low case",
+      "study": 574850.3542798827,
+      "independent": 574850.3526663771,
+      "unit": "GBP",
+      "deviation": 2.8068272774429876e-09,
+      "tolerance": 0.001,
+      "absolute": false,
+      "passed": true
+    },
+    {
+      "check": "Net present value, south, base case",
+      "study": 993844.2220945612,
+      "independent": 993844.2199310029,
+      "unit": "GBP",
+      "deviation": 2.1769591487961218e-09,
+      "tolerance": 0.001,
+      "absolute": false,
+      "passed": true
+    },
+    {
+      "check": "Net present value, south, high case",
+      "study": 1279122.2106048972,
+      "independent": 1279122.2081725427,
+      "unit": "GBP",
+      "deviation": 1.9015810041651347e-09,
+      "tolerance": 0.001,
+      "absolute": false,
+      "passed": true
+    },
+    {
+      "check": "AC feeder voltage drop, longest, east_west",
+      "study": 5.932818179546961,
+      "independent": 5.932818153621179,
+      "unit": "V",
+      "deviation": 4.369893168861621e-09,
+      "tolerance": 0.001,
+      "absolute": false,
+      "passed": true
+    },
+    {
+      "check": "AC feeder derated rating, east_west",
+      "study": 213.0128,
+      "independent": 213.0128,
+      "unit": "A",
+      "deviation": 0.0,
+      "tolerance": 0.001,
+      "absolute": false,
+      "passed": true
+    },
+    {
+      "check": "Total fault level, east_west",
+      "study": 43.75053974057257,
+      "independent": 43.750539925589564,
+      "unit": "kA",
+      "deviation": -4.228907666975413e-09,
+      "tolerance": 0.001,
+      "absolute": false,
+      "passed": true
+    },
+    {
+      "check": "Longest clearing time for 95 mm2, east_west",
+      "study": 0.09641674264527535,
+      "independent": 0.09641674182980033,
+      "unit": "s",
+      "deviation": 8.457815576083814e-09,
+      "tolerance": 0.001,
+      "absolute": false,
+      "passed": true
+    },
+    {
+      "check": "Schedule totals the installed modules, east_west",
+      "study": 1802.0,
+      "independent": 1802.0,
+      "unit": "modules",
+      "deviation": 0.0,
+      "tolerance": 0,
+      "absolute": true,
+      "passed": true
+    },
+    {
+      "check": "MPPTs with more than 2 strings or mixed facings, east_west",
+      "study": 0.0,
+      "independent": 0.0,
+      "unit": "MPPTs",
+      "deviation": 0.0,
+      "tolerance": 0,
+      "absolute": true,
+      "passed": true
+    },
+    {
+      "check": "Nominal plane-of-array energy, east_west",
+      "study": 1009.1628634564082,
+      "independent": 1008.3013133522866,
+      "unit": "MWh",
+      "deviation": 0.000854456988910649,
+      "tolerance": 0.02,
+      "absolute": false,
+      "passed": true
+    },
+    {
+      "check": "Whole loss chain to the LV panel, east_west",
+      "study": 871.1970688122731,
+      "independent": 870.2724771139892,
+      "unit": "MWh",
+      "deviation": 0.0010624163380990664,
+      "tolerance": 0.02,
+      "absolute": false,
+      "passed": true
+    },
+    {
+      "check": "Self-used energy from the hourly file, east_west",
+      "study": 822.8082603778779,
+      "independent": 822.8082577,
+      "unit": "MWh",
+      "deviation": 3.2545588384362876e-09,
+      "tolerance": 0.001,
+      "absolute": false,
+      "passed": true
+    },
+    {
+      "check": "Closure: available = self-use + export + curtailed, east_west",
+      "study": 1.1368683772161603e-13,
+      "independent": 0.0,
+      "unit": "MWh",
+      "deviation": 1.1368683772161603e-13,
+      "tolerance": 0.001,
+      "absolute": true,
+      "passed": true
+    },
+    {
+      "check": "Closure: demand = self-use + import, east_west",
+      "study": 0.0,
+      "independent": 0.0,
+      "unit": "MWh",
+      "deviation": 0.0,
+      "tolerance": 0.001,
+      "absolute": true,
+      "passed": true
+    },
+    {
+      "check": "Capital cost from the bill of quantities, east_west",
+      "study": 677517.2665,
+      "independent": 677517.27,
+      "unit": "GBP",
+      "deviation": -5.165919964841777e-09,
+      "tolerance": 0.001,
+      "absolute": false,
+      "passed": true
+    },
+    {
+      "check": "Net present value, east_west, low case",
+      "study": 534171.6513882906,
+      "independent": 534171.645159971,
+      "unit": "GBP",
+      "deviation": 1.165977201995047e-08,
+      "tolerance": 0.001,
+      "absolute": false,
+      "passed": true
+    },
+    {
+      "check": "Net present value, east_west, base case",
+      "study": 946955.4569525211,
+      "independent": 946955.4495882662,
+      "unit": "GBP",
+      "deviation": 7.7767701888202e-09,
+      "tolerance": 0.001,
+      "absolute": false,
+      "passed": true
+    },
+    {
+      "check": "Net present value, east_west, high case",
+      "study": 1227795.0605646668,
+      "independent": 1227795.052584992,
+      "unit": "GBP",
+      "deviation": 6.499191142405695e-09,
+      "tolerance": 0.001,
+      "absolute": false,
+      "passed": true
+    },
+    {
+      "check": "AC feeder voltage drop, longest, east_west_full",
+      "study": 5.932818179546961,
+      "independent": 5.932818153621179,
+      "unit": "V",
+      "deviation": 4.369893168861621e-09,
+      "tolerance": 0.001,
+      "absolute": false,
+      "passed": true
+    },
+    {
+      "check": "AC feeder derated rating, east_west_full",
+      "study": 207.48,
+      "independent": 207.48,
+      "unit": "A",
+      "deviation": 0.0,
+      "tolerance": 0.001,
+      "absolute": false,
+      "passed": true
+    },
+    {
+      "check": "Total fault level, east_west_full",
+      "study": 43.92697974057257,
+      "independent": 43.92697992558956,
+      "unit": "kA",
+      "deviation": -4.211921557982145e-09,
+      "tolerance": 0.001,
+      "absolute": false,
+      "passed": true
+    },
+    {
+      "check": "Longest clearing time for 95 mm2, east_west_full",
+      "study": 0.0956437505172238,
+      "independent": 0.09564374971153586,
+      "unit": "s",
+      "deviation": 8.423843161150053e-09,
+      "tolerance": 0.001,
+      "absolute": false,
+      "passed": true
+    },
+    {
+      "check": "Schedule totals the installed modules, east_west_full",
+      "study": 2448.0,
+      "independent": 2448.0,
+      "unit": "modules",
+      "deviation": 0.0,
+      "tolerance": 0,
+      "absolute": true,
+      "passed": true
+    },
+    {
+      "check": "MPPTs with more than 2 strings or mixed facings, east_west_full",
+      "study": 0.0,
+      "independent": 0.0,
+      "unit": "MPPTs",
+      "deviation": 0.0,
+      "tolerance": 0,
+      "absolute": true,
+      "passed": true
+    },
+    {
+      "check": "Nominal plane-of-array energy, east_west_full",
+      "study": 1370.9382296011586,
+      "independent": 1369.76782191254,
+      "unit": "MWh",
+      "deviation": 0.0008544569889109686,
+      "tolerance": 0.02,
+      "absolute": false,
+      "passed": true
+    },
+    {
+      "check": "Whole loss chain to the LV panel, east_west_full",
+      "study": 1180.4035448573757,
+      "independent": 1179.1917299611964,
+      "unit": "MWh",
+      "deviation": 0.0010276657013352066,
+      "tolerance": 0.02,
+      "absolute": false,
+      "passed": true
+    },
+    {
+      "check": "Self-used energy from the hourly file, east_west_full",
+      "study": 1076.7934521982963,
+      "independent": 1076.7934539,
+      "unit": "MWh",
+      "deviation": -1.5803436481954683e-09,
+      "tolerance": 0.001,
+      "absolute": false,
+      "passed": true
+    },
+    {
+      "check": "Closure: available = self-use + export + curtailed, east_west_full",
+      "study": -2.2737367544323206e-13,
+      "independent": 0.0,
+      "unit": "MWh",
+      "deviation": -2.2737367544323206e-13,
+      "tolerance": 0.001,
+      "absolute": true,
+      "passed": true
+    },
+    {
+      "check": "Closure: demand = self-use + import, east_west_full",
+      "study": 0.0,
+      "independent": 0.0,
+      "unit": "MWh",
+      "deviation": 0.0,
+      "tolerance": 0.001,
+      "absolute": true,
+      "passed": true
+    },
+    {
+      "check": "Capital cost from the bill of quantities, east_west_full",
+      "study": 817915.7344499999,
+      "independent": 817915.74,
+      "unit": "GBP",
+      "deviation": -6.785540180571293e-09,
+      "tolerance": 0.001,
+      "absolute": false,
+      "passed": true
+    },
+    {
+      "check": "Net present value, east_west_full, low case",
+      "study": 730441.2348849509,
+      "independent": 730441.2329616639,
+      "unit": "GBP",
+      "deviation": 2.633048310711625e-09,
+      "tolerance": 0.001,
+      "absolute": false,
+      "passed": true
+    },
+    {
+      "check": "Net present value, east_west_full, base case",
+      "study": 1267761.8452043906,
+      "independent": 1267761.8440804812,
+      "unit": "GBP",
+      "deviation": 8.865303669487961e-10,
+      "tolerance": 0.001,
+      "absolute": false,
+      "passed": true
+    },
+    {
+      "check": "Net present value, east_west_full, high case",
+      "study": 1638043.0353745546,
+      "independent": 1638043.0347641911,
+      "unit": "GBP",
+      "deviation": 3.726174611466742e-10,
+      "tolerance": 0.001,
+      "absolute": false,
+      "passed": true
+    },
+    {
+      "check": "Mean share of modules behind rooftop plant, sampled hours",
+      "study": 0.009286607142857145,
+      "independent": 0.00940603514132926,
+      "unit": "share",
+      "deviation": -0.00011942799847211409,
+      "tolerance": 0.003,
+      "absolute": true,
+      "passed": true
+    },
+    {
+      "check": "Sub-hourly clipping, 6 inverters",
+      "study": 35.20976154561824,
+      "independent": 35.687366661689104,
+      "unit": "MWh",
+      "deviation": -0.47760511607086187,
+      "tolerance": 8.921841665422276,
+      "absolute": true,
+      "passed": true
+    },
+    {
+      "check": "Sub-hourly clipping, 7 inverters",
+      "study": 7.662528101820928,
+      "independent": 7.9182860638525066,
+      "unit": "MWh",
+      "deviation": -0.25575796203157886,
+      "tolerance": 1.9795715159631266,
+      "absolute": true,
+      "passed": true
+    },
+    {
+      "check": "Sub-hourly clipping, 8 inverters",
+      "study": 0.544683371949574,
+      "independent": 0.6149800910122128,
+      "unit": "MWh",
+      "deviation": -0.0702967190626389,
+      "tolerance": 0.5,
+      "absolute": true,
+      "passed": true
+    },
+    {
+      "check": "Sub-hourly clipping, 9 inverters",
+      "study": 0.00014656573149618982,
+      "independent": 1.627740896916576e-05,
+      "unit": "MWh",
+      "deviation": 0.00013028832252702407,
+      "tolerance": 0.5,
+      "absolute": true,
+      "passed": true
+    },
+    {
+      "check": "Sub-hourly clipping, 10 inverters",
+      "study": 0.0,
+      "independent": 0.0,
+      "unit": "MWh",
+      "deviation": 0.0,
+      "tolerance": 0.5,
+      "absolute": true,
+      "passed": true
+    },
+    {
+      "check": "Sub-hourly clipping, 8 inverters, full roof",
+      "study": 52.636599942311854,
+      "independent": 53.17369257952846,
+      "unit": "MWh",
+      "deviation": -0.5370926372166096,
+      "tolerance": 13.293423144882116,
+      "absolute": true,
+      "passed": true
+    },
+    {
+      "check": "Sub-hourly clipping, 9 inverters, full roof",
+      "study": 21.929212278359678,
+      "independent": 22.320927162461064,
+      "unit": "MWh",
+      "deviation": -0.3917148841013862,
+      "tolerance": 5.580231790615266,
+      "absolute": true,
+      "passed": true
+    },
+    {
+      "check": "Sub-hourly clipping, 10 inverters, full roof",
+      "study": 5.249518484145288,
+      "independent": 5.462256343758883,
+      "unit": "MWh",
+      "deviation": -0.21273785961359426,
+      "tolerance": 1.3655640859397207,
+      "absolute": true,
+      "passed": true
+    },
+    {
+      "check": "P90 for a single year, by random sampling",
+      "study": 795.9836179404587,
+      "independent": 795.8567611030785,
+      "unit": "MWh",
+      "deviation": 0.00015939656930768928,
+      "tolerance": 0.005,
+      "absolute": false,
+      "passed": true
+    },
+    {
+      "check": "Annual horizontal irradiation against the reference",
+      "study": 1026.0592221,
+      "independent": 947.5,
+      "unit": "kWh/m2",
+      "deviation": 0.08291210775725588,
+      "tolerance": 0.1,
+      "absolute": false,
+      "passed": true
+    },
+    {
+      "check": "Annual south 30 degree irradiation against the reference",
+      "study": 1200.6042997770817,
+      "independent": 1093.7,
+      "unit": "kWh/m2",
+      "deviation": 0.09774554244955803,
+      "tolerance": 0.1,
+      "absolute": false,
+      "passed": true
+    },
+    {
+      "check": "CAMS complete years found",
+      "study": 10.0,
+      "independent": 10.0,
+      "unit": "years",
+      "deviation": 0.0,
+      "tolerance": 0,
+      "absolute": true,
+      "passed": true
+    },
+    {
+      "check": "Design-year irradiation equals the mean of all CAMS years",
+      "study": 1026.0592221,
+      "independent": 1026.0592195699992,
+      "unit": "kWh/m2",
+      "deviation": 2.465745356794628e-09,
+      "tolerance": 0.001,
+      "absolute": false,
+      "passed": true
+    },
+    {
+      "check": "Design-year energy against the mean of all years, south",
+      "study": 884.8068730960052,
+      "independent": 878.774581180119,
+      "unit": "MWh",
+      "deviation": 0.006864436051149119,
+      "tolerance": 0.02,
+      "absolute": false,
+      "passed": true
+    },
+    {
+      "check": "Design-year energy against the mean of all years, east_west",
+      "study": 870.5119465325595,
+      "independent": 869.0884669227429,
+      "unit": "MWh",
+      "deviation": 0.0016378995510742647,
+      "tolerance": 0.02,
+      "absolute": false,
+      "passed": true
+    },
+    {
+      "check": "Design-year energy against the mean of all years, east_west_full",
+      "study": 1159.6216968731271,
+      "independent": 1156.036500382977,
+      "unit": "MWh",
+      "deviation": 0.0031012831246784943,
+      "tolerance": 0.02,
+      "absolute": false,
+      "passed": true
+    }
+  ],
+  "information_not_pass_fail": {
+    "weather_source": "cams",
+    "annual_diffuse_share_model": 0.5684360126955289
+  }
+}

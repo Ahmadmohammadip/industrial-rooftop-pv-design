@@ -1,0 +1,1333 @@
+{
+  "run_id": "P01-9177a7f31f",
+  "status": "REVISION D - hypothetical site, not for construction",
+  "weather_source": "cams",
+  "weather": {
+    "year_used": 2019,
+    "years": [
+      2016,
+      2017,
+      2018,
+      2019,
+      2020,
+      2021,
+      2022,
+      2023,
+      2024,
+      2025
+    ],
+    "ghi_kwh_m2": 1026.05921957,
+    "scale_to_mean": 0.9900816283110181,
+    "monthly_ghi_kwh_m2": [
+      23.638269369737493,
+      49.62919050630019,
+      82.98931187525109,
+      127.32690320014557,
+      149.61672366860896,
+      125.23191582072913,
+      147.72495222654214,
+      132.29142911365506,
+      95.38033196580773,
+      50.2112279119803,
+      22.37444254721883,
+      19.644521364023664
+    ],
+    "monthly_mean_ghi_kwh_m2": [
+      22.84790294,
+      38.643311589999996,
+      77.64956121,
+      124.18351863999999,
+      153.61834263999998,
+      149.15655623,
+      148.6333922,
+      129.12271978,
+      88.30218169999999,
+      50.39904926,
+      26.08429887,
+      17.418384510000003
+    ],
+    "ghi_by_year": {
+      "2016": 998.230788,
+      "2017": 964.6403675,
+      "2018": 1060.949104,
+      "2019": 1036.3380051,
+      "2020": 1057.1022701,
+      "2021": 998.0727106999999,
+      "2022": 1087.6667538000002,
+      "2023": 1012.4590829999999,
+      "2024": 955.4285218000001,
+      "2025": 1089.7045917
+    },
+    "reference_ghi_kwh_m2": 947.5,
+    "diffuse_share": 0.5684360146988495
+  },
+  "string": {
+    "n": 17,
+    "parallel": 2,
+    "voc_cold_v": 948.1449099999999,
+    "vmp_hot_v": 608.342875,
+    "vmp_cold_v": 813.16491,
+    "imp_mppt_a": 26.22,
+    "isc_design_mppt_a": 35.0,
+    "isc_design_input_a": 17.5,
+    "checks": {
+      "voc_cold <= inverter max": true,
+      "voc_cold <= building cap": true,
+      "vmp_hot >= mppt min": true,
+      "vmp_cold <= mppt max": true,
+      "imp <= mppt current": true,
+      "string imp <= input current": true,
+      "isc design <= mppt short-circuit": true
+    }
+  },
+  "string_length_study": [
+    {
+      "modules": 17,
+      "voc_v": {
+        "-13.3": 937.6471974999998,
+        "-15.0": 941.6129999999998,
+        "-17.8": 948.1449099999999
+      }
+    },
+    {
+      "modules": 18,
+      "voc_v": {
+        "-13.3": 992.8029149999999,
+        "-15.0": 997.0019999999998,
+        "-17.8": 1003.9181399999999
+      }
+    },
+    {
+      "modules": 19,
+      "voc_v": {
+        "-13.3": 1047.9586325,
+        "-15.0": 1052.3909999999998,
+        "-17.8": 1059.69137
+      }
+    }
+  ],
+  "string_max_at_1100V": 19,
+  "string_max_at_1000V": 17,
+  "option_matrix": [
+    {
+      "module": "JA JAM72S30-550/MR",
+      "inverter": "Huawei SUN2000-100KTL-M2",
+      "modules_per_string": 17,
+      "strings": 106,
+      "strings_per_mppt": 2,
+      "tightest_margin": 0.05185509000000013,
+      "passed": true,
+      "failing": ""
+    },
+    {
+      "module": "JA JAM72S30-550/MR",
+      "inverter": "Huawei SUN2000-100KTL-M1",
+      "modules_per_string": 17,
+      "strings": 106,
+      "strings_per_mppt": 2,
+      "tightest_margin": -0.008461538461538418,
+      "passed": false,
+      "failing": "MPPT current (A): 26.2 against 26"
+    },
+    {
+      "module": "JA JAM72S30-550/MR",
+      "inverter": "Sungrow SG110CX",
+      "modules_per_string": 17,
+      "strings": 106,
+      "strings_per_mppt": 2,
+      "tightest_margin": -0.008461538461538418,
+      "passed": false,
+      "failing": "MPPT current (A): 26.2 against 26"
+    },
+    {
+      "module": "LONGi LR5-72HPH-550M",
+      "inverter": "Huawei SUN2000-100KTL-M2",
+      "modules_per_string": 18,
+      "strings": 101,
+      "strings_per_mppt": 2,
+      "tightest_margin": 0.0019303120000000718,
+      "passed": true,
+      "failing": ""
+    },
+    {
+      "module": "LONGi LR5-72HPH-550M",
+      "inverter": "Huawei SUN2000-100KTL-M1",
+      "modules_per_string": 18,
+      "strings": 101,
+      "strings_per_mppt": 2,
+      "tightest_margin": -0.009230769230769171,
+      "passed": false,
+      "failing": "MPPT current (A): 26.2 against 26"
+    },
+    {
+      "module": "LONGi LR5-72HPH-550M",
+      "inverter": "Sungrow SG110CX",
+      "modules_per_string": 18,
+      "strings": 101,
+      "strings_per_mppt": 2,
+      "tightest_margin": -0.009230769230769171,
+      "passed": false,
+      "failing": "MPPT current (A): 26.2 against 26"
+    },
+    {
+      "module": "Trina TSM-550DE19",
+      "inverter": "Huawei SUN2000-100KTL-M2",
+      "modules_per_string": 23,
+      "strings": 79,
+      "strings_per_mppt": 1,
+      "tightest_margin": 0.03502809999999999,
+      "passed": true,
+      "failing": ""
+    },
+    {
+      "module": "Trina TSM-550DE19",
+      "inverter": "Huawei SUN2000-100KTL-M1",
+      "modules_per_string": 23,
+      "strings": 79,
+      "strings_per_mppt": 1,
+      "tightest_margin": 0.03502809999999999,
+      "passed": true,
+      "failing": ""
+    },
+    {
+      "module": "Trina TSM-550DE19",
+      "inverter": "Sungrow SG110CX",
+      "modules_per_string": 23,
+      "strings": 79,
+      "strings_per_mppt": 2,
+      "tightest_margin": -0.33846153846153837,
+      "passed": false,
+      "failing": "MPPT current (A): 34.8 against 26; MPPT short-circuit (A): 46.3 against 40"
+    }
+  ],
+  "dc_cable": {
+    "mm2": 6.0,
+    "derated_a": 23.598000000000003,
+    "required_a": 17.5,
+    "passed": true,
+    "reverse_current_a": 17.5,
+    "module_series_fuse_a": 25.0,
+    "string_fuse_required": false
+  },
+  "row_gap_south_m": 0.8164509910280429,
+  "demand": {
+    "annual_mwh": 4975.460693568619,
+    "peak_kw": 1196.304753629823,
+    "min_kw": 186.63704618787256,
+    "load_factor": 0.4747744780716632,
+    "by_day_type": {
+      "saturday": {
+        "hours": 1176,
+        "mwh": 510.05923304520803,
+        "mean_kw": 433.72383762347624
+      },
+      "shutdown": {
+        "hours": 552,
+        "mwh": 142.1468364678857,
+        "mean_kw": 257.51238490559007
+      },
+      "sunday": {
+        "hours": 1176,
+        "mwh": 259.3323508279808,
+        "mean_kw": 220.52070648637823
+      },
+      "weekday": {
+        "hours": 5856,
+        "mwh": 4063.9222732275443,
+        "mean_kw": 693.9757980238293
+      }
+    },
+    "by_shift": {
+      "core 08-17": {
+        "hours": 3285,
+        "mwh": 2602.301079400684,
+        "mean_kw": 792.1768887064487
+      },
+      "night 22-06": {
+        "hours": 2920,
+        "mwh": 642.9780376457143,
+        "mean_kw": 220.19795809784733
+      },
+      "outer shift 06-08, 17-22": {
+        "hours": 2555,
+        "mwh": 1730.1815765222207,
+        "mean_kw": 677.1747853315932
+      }
+    },
+    "by_season": {
+      "autumn": {
+        "hours": 2185,
+        "mwh": 1285.9078146484912,
+        "mean_kw": 588.5161623105223
+      },
+      "spring": {
+        "hours": 2207,
+        "mwh": 1296.0809388200719,
+        "mean_kw": 587.2591476302999
+      },
+      "summer": {
+        "hours": 2208,
+        "mwh": 1181.059945661407,
+        "mean_kw": 534.9003377089706
+      },
+      "winter": {
+        "hours": 2160,
+        "mwh": 1212.4119944386487,
+        "mean_kw": 561.3018492771522
+      }
+    }
+  },
+  "configurations": {
+    "south": {
+      "modules_that_fit": 1717,
+      "strings": {
+        "S": 99
+      },
+      "modules": 1683,
+      "dc_kwp": 925.65,
+      "inverters": 8,
+      "dc_ac": 1.1570625,
+      "kwp_per_inverter": [
+        112.19999999999999,
+        121.55
+      ],
+      "max_active_power_kw": 880.0,
+      "g99_type": "A",
+      "annual_energy_mwh": 884.8068730960052,
+      "specific_yield_kwh_per_kwp": 955.8762740733595,
+      "performance_ratio": 0.8633611177443671,
+      "hidden_clipping_mwh": 0.5446833719496453,
+      "subhourly_factor": 0.9993847829509415,
+      "uncertainty": {
+        "p50_mwh": 878.774581180119,
+        "sigma_single_year": 0.07351388314677669,
+        "sigma_horizon": 0.056733834238522095,
+        "p90_single_year_mwh": 795.9836179404587,
+        "p90_horizon_mwh": 814.8812241184547,
+        "interannual_sigma": 0.047714025147157516,
+        "interannual_status": "measured",
+        "years": [
+          2016,
+          2017,
+          2018,
+          2019,
+          2020,
+          2021,
+          2022,
+          2023,
+          2024,
+          2025
+        ],
+        "yearly_mwh": {
+          "2016": 858.7488756618479,
+          "2017": 823.8598105927222,
+          "2018": 902.3220809068429,
+          "2019": 893.1590384282906,
+          "2020": 905.5079138514075,
+          "2021": 853.4626425666733,
+          "2022": 934.3499930473721,
+          "2023": 868.6526862412906,
+          "2024": 814.4702969053753,
+          "2025": 933.2124735993671
+        },
+        "npv_base_at_p90_horizon_gbp": 875938.3067511996
+      },
+      "roof_load": {
+        "module_mass_t": 48.1338,
+        "system_kg_per_m2": [
+          23.071316309829626,
+          36.071316309829626
+        ]
+      },
+      "module_area_m2": 4347.6131159999995,
+      "loss_walk_mwh": {
+        "nominal_poa": 1024.8398438508184,
+        "after_row_shading": 1021.5686006491305,
+        "after_plant_shading": 1020.388380550727,
+        "after_iam": 970.3202102963402,
+        "after_temperature": 949.4948742725929,
+        "after_soiling_lid_mismatch": 907.3819281139805,
+        "after_dc_cable": 904.9746332400143,
+        "after_inverter_efficiency": 890.495039108174,
+        "after_clipping": 890.495039108174,
+        "at_lv_panel": 885.3515564679549
+      },
+      "plant_shading_upper_bound_mwh": 6.1108114376900176,
+      "balance": {
+        "available_mwh": 885.3515564679549,
+        "generation_mwh": 885.3515564679549,
+        "demand_mwh": 4975.460693568619,
+        "self_used_mwh": 834.4833803732092,
+        "export_mwh": 50.868176094745635,
+        "curtailed_mwh": 0.0,
+        "import_mwh": 4140.97731319541,
+        "self_consumption": 0.9425446584205708,
+        "self_sufficiency": 0.16771982169447733,
+        "peak_export_kw": 456.509278378506
+      },
+      "longest_string_run_m": 62.868175404446305,
+      "worst_string_dv_frac": 0.009314023959022023,
+      "all_string_checks_passed": true,
+      "ac_feeder": {
+        "mm2": 95,
+        "length_m": 83.89,
+        "r_ohm_per_m": 0.0002545574742526316,
+        "dv_v": 5.932818179546961,
+        "dv_frac": 0.014832045448867402,
+        "loss_w": 1648.261180054599,
+        "derated_a": 213.0128,
+        "breaker_a": 200,
+        "rating_ok": true,
+        "dv_ok": true,
+        "tried": [
+          {
+            "mm2": 50,
+            "length_m": 83.89,
+            "r_ohm_per_m": 0.0004836592010800001,
+            "dv_v": 11.272354541139226,
+            "dv_frac": 0.028180886352848065,
+            "loss_w": 3131.696242103738,
+            "derated_a": 138.0379,
+            "breaker_a": 200,
+            "rating_ok": false,
+            "dv_ok": false
+          },
+          {
+            "mm2": 70,
+            "length_m": 83.89,
+            "r_ohm_per_m": 0.0003454708579142858,
+            "dv_v": 8.051681815099448,
+            "dv_frac": 0.02012920453774862,
+            "loss_w": 2236.9258872169557,
+            "derated_a": 175.8757,
+            "breaker_a": 200,
+            "rating_ok": false,
+            "dv_ok": false
+          }
+        ]
+      },
+      "ac_feeder_lengths_m": [
+        81.69,
+        81.69,
+        81.69,
+        81.69,
+        83.89,
+        83.89,
+        83.89,
+        83.89
+      ],
+      "fault": {
+        "transformer_ka": 42.33901974057257,
+        "inverter_ka": 1.41152,
+        "total_ka": 43.75053974057257,
+        "switchgear_icu_ka": 50,
+        "breaking_ok": true,
+        "i2t_a2s": 95705486.37957098,
+        "cable_k2s2_a2s": 184552225,
+        "thermal_ok": true,
+        "min_cable_mm2": 68.41201462393445,
+        "clearing_time_s": 0.05,
+        "longest_clearing_time_s": 0.09641674264527535,
+        "three_phase_at_inverter_ka": 9.292757151375413,
+        "main_current_a": 1283.2,
+        "main_breaker_a": 1600,
+        "main_ok": true
+      },
+      "capex_gbp": 657348.3702,
+      "capex_gbp_per_kwp": 710.147863879436,
+      "finance": {
+        "low": {
+          "npv_gbp": 574850.3542798827,
+          "irr": 0.1846653444678392,
+          "payback_years": 5.256908462338824,
+          "breakeven_delivered_p": 9.534901235272981
+        },
+        "base": {
+          "npv_gbp": 993844.2220945612,
+          "irr": 0.25124397331223974,
+          "payback_years": 3.8374500638185536,
+          "breakeven_delivered_p": 9.41046774522299
+        },
+        "high": {
+          "npv_gbp": 1279122.2106048972,
+          "irr": 0.2949221434604607,
+          "payback_years": 3.239756935048205,
+          "breakeven_delivered_p": 9.231404918077889
+        }
+      }
+    },
+    "east_west": {
+      "modules_that_fit": 2510,
+      "strings": {
+        "E": 53,
+        "W": 53
+      },
+      "modules": 1802,
+      "dc_kwp": 991.1,
+      "inverters": 8,
+      "dc_ac": 1.238875,
+      "kwp_per_inverter": [
+        121.55,
+        130.9
+      ],
+      "max_active_power_kw": 880.0,
+      "g99_type": "A",
+      "annual_energy_mwh": 870.5119465325595,
+      "specific_yield_kwh_per_kwp": 878.329075302754,
+      "performance_ratio": 0.8626079873282635,
+      "hidden_clipping_mwh": 0.6851222797135961,
+      "subhourly_factor": 0.9992135851872784,
+      "uncertainty": {
+        "p50_mwh": 869.0884669227429,
+        "sigma_single_year": 0.07084786420342452,
+        "sigma_horizon": 0.056300482645324744,
+        "p90_single_year_mwh": 790.1794133245662,
+        "p90_horizon_mwh": 806.3820204742357,
+        "interannual_sigma": 0.043894707303509854,
+        "interannual_status": "measured",
+        "years": [
+          2016,
+          2017,
+          2018,
+          2019,
+          2020,
+          2021,
+          2022,
+          2023,
+          2024,
+          2025
+        ],
+        "yearly_mwh": {
+          "2016": 847.8946567898124,
+          "2017": 819.6412445387077,
+          "2018": 895.7868843139315,
+          "2019": 878.6633766471037,
+          "2020": 894.0961622206199,
+          "2021": 847.4853093242809,
+          "2022": 917.7104874784795,
+          "2023": 857.2549901019448,
+          "2024": 812.3899901108517,
+          "2025": 919.9615677016963
+        },
+        "npv_base_at_p90_horizon_gbp": 838712.3360495624
+      },
+      "roof_load": {
+        "module_mass_t": 51.537200000000006,
+        "system_kg_per_m2": [
+          23.071316309829626,
+          36.071316309829626
+        ]
+      },
+      "module_area_m2": 4655.020104,
+      "loss_walk_mwh": {
+        "nominal_poa": 1009.1628634564082,
+        "after_row_shading": 1007.0162535108508,
+        "after_plant_shading": 1006.1176591532985,
+        "after_iam": 949.8134668283496,
+        "after_temperature": 933.6049383044997,
+        "after_soiling_lid_mismatch": 892.1967584758802,
+        "after_dc_cable": 890.3340128142803,
+        "after_inverter_efficiency": 876.0886686092518,
+        "after_clipping": 876.0886686092518,
+        "at_lv_panel": 871.1970688122731
+      },
+      "plant_shading_upper_bound_mwh": 6.441933093234297,
+      "balance": {
+        "available_mwh": 871.1970688122731,
+        "generation_mwh": 871.1970688122732,
+        "demand_mwh": 4975.460693568619,
+        "self_used_mwh": 822.8082603778779,
+        "export_mwh": 48.388808434395266,
+        "curtailed_mwh": 0.0,
+        "import_mwh": 4152.652433190741,
+        "self_consumption": 0.9444571037178017,
+        "self_sufficiency": 0.16537328120016234,
+        "peak_export_kw": 452.7240059991075
+      },
+      "longest_string_run_m": 56.116410995719455,
+      "worst_string_dv_frac": 0.008313738917122964,
+      "all_string_checks_passed": true,
+      "ac_feeder": {
+        "mm2": 95,
+        "length_m": 83.89,
+        "r_ohm_per_m": 0.0002545574742526316,
+        "dv_v": 5.932818179546961,
+        "dv_frac": 0.014832045448867402,
+        "loss_w": 1648.261180054599,
+        "derated_a": 213.0128,
+        "breaker_a": 200,
+        "rating_ok": true,
+        "dv_ok": true,
+        "tried": [
+          {
+            "mm2": 50,
+            "length_m": 83.89,
+            "r_ohm_per_m": 0.0004836592010800001,
+            "dv_v": 11.272354541139226,
+            "dv_frac": 0.028180886352848065,
+            "loss_w": 3131.696242103738,
+            "derated_a": 138.0379,
+            "breaker_a": 200,
+            "rating_ok": false,
+            "dv_ok": false
+          },
+          {
+            "mm2": 70,
+            "length_m": 83.89,
+            "r_ohm_per_m": 0.0003454708579142858,
+            "dv_v": 8.051681815099448,
+            "dv_frac": 0.02012920453774862,
+            "loss_w": 2236.9258872169557,
+            "derated_a": 175.8757,
+            "breaker_a": 200,
+            "rating_ok": false,
+            "dv_ok": false
+          }
+        ]
+      },
+      "ac_feeder_lengths_m": [
+        81.69,
+        81.69,
+        81.69,
+        81.69,
+        83.89,
+        83.89,
+        83.89,
+        83.89
+      ],
+      "fault": {
+        "transformer_ka": 42.33901974057257,
+        "inverter_ka": 1.41152,
+        "total_ka": 43.75053974057257,
+        "switchgear_icu_ka": 50,
+        "breaking_ok": true,
+        "i2t_a2s": 95705486.37957098,
+        "cable_k2s2_a2s": 184552225,
+        "thermal_ok": true,
+        "min_cable_mm2": 68.41201462393445,
+        "clearing_time_s": 0.05,
+        "longest_clearing_time_s": 0.09641674264527535,
+        "three_phase_at_inverter_ka": 9.292757151375413,
+        "main_current_a": 1283.2,
+        "main_breaker_a": 1600,
+        "main_ok": true
+      },
+      "capex_gbp": 677517.2665,
+      "capex_gbp_per_kwp": 683.6013182322672,
+      "finance": {
+        "low": {
+          "npv_gbp": 534171.6513882906,
+          "irr": 0.17531814956699804,
+          "payback_years": 5.532755539041058,
+          "breakeven_delivered_p": 10.049652624639654
+        },
+        "base": {
+          "npv_gbp": 946955.4569525211,
+          "irr": 0.23959645987257489,
+          "payback_years": 4.0329612701201825,
+          "breakeven_delivered_p": 9.929604579455402
+        },
+        "high": {
+          "npv_gbp": 1227795.0605646668,
+          "irr": 0.2816020378311995,
+          "payback_years": 3.402007258666147,
+          "breakeven_delivered_p": 9.75685251443416
+        }
+      }
+    },
+    "east_west_full": {
+      "modules_that_fit": 2510,
+      "strings": {
+        "E": 72,
+        "W": 72
+      },
+      "modules": 2448,
+      "dc_kwp": 1346.4,
+      "inverters": 9,
+      "dc_ac": 1.496,
+      "kwp_per_inverter": [
+        149.6,
+        149.6
+      ],
+      "max_active_power_kw": 990.0,
+      "g99_type": "A",
+      "annual_energy_mwh": 1159.6216968731271,
+      "specific_yield_kwh_per_kwp": 861.2757701077888,
+      "performance_ratio": 0.8458599168326432,
+      "hidden_clipping_mwh": 20.781847984248543,
+      "subhourly_factor": 0.9823942853486097,
+      "uncertainty": {
+        "p50_mwh": 1156.036500382977,
+        "sigma_single_year": 0.07044822302703217,
+        "sigma_horizon": 0.05623662101799135,
+        "p90_single_year_mwh": 1051.666021748079,
+        "p90_horizon_mwh": 1072.7207998548754,
+        "interannual_sigma": 0.04330601603878302,
+        "interannual_status": "measured",
+        "years": [
+          2016,
+          2017,
+          2018,
+          2019,
+          2020,
+          2021,
+          2022,
+          2023,
+          2024,
+          2025
+        ],
+        "yearly_mwh": {
+          "2016": 1129.4382408607025,
+          "2017": 1091.3255786867173,
+          "2018": 1188.9082683028366,
+          "2019": 1170.1632076227727,
+          "2020": 1187.9488657983297,
+          "2021": 1127.172856222981,
+          "2022": 1221.3004451724862,
+          "2023": 1139.7336092318722,
+          "2024": 1081.5624786186545,
+          "2025": 1222.8114533124174
+        },
+        "npv_base_at_p90_horizon_gbp": 1127293.7225220217
+      },
+      "roof_load": {
+        "module_mass_t": 70.0128,
+        "system_kg_per_m2": [
+          23.071316309829626,
+          36.071316309829626
+        ]
+      },
+      "module_area_m2": 6323.800896,
+      "loss_walk_mwh": {
+        "nominal_poa": 1370.9382296011586,
+        "after_row_shading": 1368.022080241156,
+        "after_plant_shading": 1366.4585913107594,
+        "after_iam": 1290.041470741013,
+        "after_temperature": 1268.0230212436418,
+        "after_soiling_lid_mismatch": 1211.7823961824224,
+        "after_dc_cable": 1208.866517282218,
+        "after_inverter_efficiency": 1189.5246530057025,
+        "after_clipping": 1188.377288711591,
+        "at_lv_panel": 1180.4035448573757
+      },
+      "plant_shading_upper_bound_mwh": 9.656548708222772,
+      "balance": {
+        "available_mwh": 1180.4035448573757,
+        "generation_mwh": 1180.4035448573754,
+        "demand_mwh": 4975.460693568619,
+        "self_used_mwh": 1076.7934521982963,
+        "export_mwh": 103.6100926590791,
+        "curtailed_mwh": 0.0,
+        "import_mwh": 3898.6672413703222,
+        "self_consumption": 0.9122248547028906,
+        "self_sufficiency": 0.21642085397040345,
+        "peak_export_kw": 679.1964944443864
+      },
+      "longest_string_run_m": 62.818736577602884,
+      "worst_string_dv_frac": 0.009306699515219365,
+      "all_string_checks_passed": true,
+      "ac_feeder": {
+        "mm2": 95,
+        "length_m": 83.89,
+        "r_ohm_per_m": 0.0002545574742526316,
+        "dv_v": 5.932818179546961,
+        "dv_frac": 0.014832045448867402,
+        "loss_w": 1648.261180054599,
+        "derated_a": 207.48,
+        "breaker_a": 200,
+        "rating_ok": true,
+        "dv_ok": true,
+        "tried": [
+          {
+            "mm2": 50,
+            "length_m": 83.89,
+            "r_ohm_per_m": 0.0004836592010800001,
+            "dv_v": 11.272354541139226,
+            "dv_frac": 0.028180886352848065,
+            "loss_w": 3131.696242103738,
+            "derated_a": 134.45250000000001,
+            "breaker_a": 200,
+            "rating_ok": false,
+            "dv_ok": false
+          },
+          {
+            "mm2": 70,
+            "length_m": 83.89,
+            "r_ohm_per_m": 0.0003454708579142858,
+            "dv_v": 8.051681815099448,
+            "dv_frac": 0.02012920453774862,
+            "loss_w": 2236.9258872169557,
+            "derated_a": 171.3075,
+            "breaker_a": 200,
+            "rating_ok": false,
+            "dv_ok": false
+          }
+        ]
+      },
+      "ac_feeder_lengths_m": [
+        81.69,
+        81.69,
+        81.69,
+        81.69,
+        81.69,
+        83.89,
+        83.89,
+        83.89,
+        83.89
+      ],
+      "fault": {
+        "transformer_ka": 42.33901974057257,
+        "inverter_ka": 1.58796,
+        "total_ka": 43.92697974057257,
+        "switchgear_icu_ka": 50,
+        "breaking_ok": true,
+        "i2t_a2s": 96478977.45643365,
+        "cable_k2s2_a2s": 184552225,
+        "thermal_ok": true,
+        "min_cable_mm2": 68.68791101131214,
+        "clearing_time_s": 0.05,
+        "longest_clearing_time_s": 0.0956437505172238,
+        "three_phase_at_inverter_ka": 9.292757151375413,
+        "main_current_a": 1443.6000000000001,
+        "main_breaker_a": 1600,
+        "main_ok": true
+      },
+      "capex_gbp": 817915.7344499999,
+      "capex_gbp_per_kwp": 607.4834629010694,
+      "finance": {
+        "low": {
+          "npv_gbp": 730441.2348849509,
+          "irr": 0.18681219344765967,
+          "payback_years": 5.194260236727275,
+          "breakeven_delivered_p": 9.519143696388278
+        },
+        "base": {
+          "npv_gbp": 1267761.8452043906,
+          "irr": 0.2553574112368289,
+          "payback_years": 3.77045147372326,
+          "breakeven_delivered_p": 9.322726972108054
+        },
+        "high": {
+          "npv_gbp": 1638043.0353745546,
+          "irr": 0.3009335160917937,
+          "payback_years": 3.1694198391490844,
+          "breakeven_delivered_p": 9.040078515216997
+        }
+      }
+    }
+  },
+  "selected": "south",
+  "equal_capacity": {
+    "south": {
+      "dc_kwp": 925.65,
+      "annual_energy_mwh": 884.8068730960052,
+      "capex_gbp": 657348.3702,
+      "npv_base_gbp": 993844.2220945612
+    },
+    "east_west": {
+      "dc_kwp": 925.65,
+      "annual_energy_mwh": 813.9810005417474,
+      "capex_gbp": 654415.2176499999,
+      "npv_base_gbp": 877225.0985139582
+    }
+  },
+  "layout_switch": {
+    "npv_advantage_gbp": 46888.765142040094,
+    "extra_capex_on_selected_to_switch_gbp_per_kwp": 65.91248006565664
+  },
+  "full_roof_decision": {
+    "head_to_head": [
+      {
+        "test": "Base case",
+        "selected_npv_gbp": 993844.2220945612,
+        "full_roof_npv_gbp": 1267761.8452043906
+      },
+      {
+        "test": "Low tariff case",
+        "selected_npv_gbp": 574850.3542798827,
+        "full_roof_npv_gbp": 730441.2348849509
+      },
+      {
+        "test": "High tariff case",
+        "selected_npv_gbp": 1279122.2106048972,
+        "full_roof_npv_gbp": 1638043.0353745546
+      },
+      {
+        "test": "Capital cost +20 %",
+        "selected_npv_gbp": 892807.342971228,
+        "full_roof_npv_gbp": 1142045.1675018906
+      },
+      {
+        "test": "Demand halved",
+        "selected_npv_gbp": 859161.18875156,
+        "full_roof_npv_gbp": 1001760.4488428392
+      },
+      {
+        "test": "Demand at one quarter",
+        "selected_npv_gbp": 546341.6939878579,
+        "full_roof_npv_gbp": 558474.1634538035
+      },
+      {
+        "test": "No export allowed",
+        "selected_npv_gbp": 974189.1552914877,
+        "full_roof_npv_gbp": 1228408.331441093
+      },
+      {
+        "test": "Everything unfavourable",
+        "selected_npv_gbp": 190181.3550820777,
+        "full_roof_npv_gbp": 192382.8435127188
+      }
+    ],
+    "extra_capex_gbp": 160567.36424999987,
+    "incremental": {
+      "npv_gbp": 273917.62310982944,
+      "irr": 0.27214830777488264,
+      "payback_years": 3.518859661602806
+    },
+    "npv_gain_gbp": 273917.6231098294,
+    "extra_roof_cost_to_cancel_gain_gbp": 356422.9312754406
+  },
+  "dcac_sweep": [
+    {
+      "inverters": 6,
+      "dc_ac": 1.54275,
+      "max_active_power_kw": 660.0,
+      "g99_type": "A",
+      "at_lv_panel_mwh": 876.7748122066399,
+      "hourly_clipping_mwh": 7.060046848882291,
+      "subhourly_clipping_mwh": 35.20976154561824,
+      "subhourly_range_mwh": [
+        35.134326451940694,
+        35.26808384745652
+      ],
+      "net_energy_mwh": 848.625097509904,
+      "capex_gbp": 629910.7152,
+      "npv_base_gbp": 953398.4521768048
+    },
+    {
+      "inverters": 7,
+      "dc_ac": 1.3223571428571428,
+      "max_active_power_kw": 770.0,
+      "g99_type": "A",
+      "at_lv_panel_mwh": 884.2533301837353,
+      "hourly_clipping_mwh": 0.20353835260616143,
+      "subhourly_clipping_mwh": 7.662528101820928,
+      "subhourly_range_mwh": [
+        7.605493081584529,
+        7.715870461634131
+      ],
+      "net_energy_mwh": 876.7943404345206,
+      "capex_gbp": 644921.5099500001,
+      "npv_base_gbp": 989895.9163029836
+    },
+    {
+      "inverters": 8,
+      "dc_ac": 1.1570624999999999,
+      "max_active_power_kw": 880.0,
+      "g99_type": "A",
+      "at_lv_panel_mwh": 885.3515564679549,
+      "hourly_clipping_mwh": 0.0,
+      "subhourly_clipping_mwh": 0.544683371949574,
+      "subhourly_range_mwh": [
+        0.5242403352591377,
+        0.5683492450304978
+      ],
+      "net_energy_mwh": 884.8068730960052,
+      "capex_gbp": 657348.3702,
+      "npv_base_gbp": 993844.2220945612
+    },
+    {
+      "inverters": 9,
+      "dc_ac": 1.0285,
+      "max_active_power_kw": 990.0,
+      "g99_type": "A",
+      "at_lv_panel_mwh": 885.7980786853456,
+      "hourly_clipping_mwh": 0.0,
+      "subhourly_clipping_mwh": 0.00014656573149618982,
+      "subhourly_range_mwh": [
+        0.0,
+        0.00022842364879084394
+      ],
+      "net_energy_mwh": 885.7979321196141,
+      "capex_gbp": 672076.2894499999,
+      "npv_base_gbp": 983309.6812084283
+    },
+    {
+      "inverters": 10,
+      "dc_ac": 0.92565,
+      "max_active_power_kw": 1100.0,
+      "g99_type": "B",
+      "at_lv_panel_mwh": 886.3802529959987,
+      "hourly_clipping_mwh": 0.0,
+      "subhourly_clipping_mwh": 0.0,
+      "subhourly_range_mwh": [
+        0.0,
+        0.0
+      ],
+      "net_energy_mwh": 886.3802529959987,
+      "capex_gbp": 684864.6721999999,
+      "npv_base_gbp": 973485.3859487126
+    }
+  ],
+  "full_roof_sweep": [
+    {
+      "inverters": 8,
+      "dc_ac": 1.683,
+      "max_active_power_kw": 880.0,
+      "g99_type": "A",
+      "at_lv_panel_mwh": 1172.3600612311302,
+      "hourly_clipping_mwh": 8.414678147095966,
+      "subhourly_clipping_mwh": 52.636599942311854,
+      "subhourly_range_mwh": [
+        52.48744195564745,
+        52.73193004356562
+      ],
+      "net_energy_mwh": 1128.1381394359144,
+      "capex_gbp": 803925.3211,
+      "npv_base_gbp": 1225714.931094124
+    },
+    {
+      "inverters": 9,
+      "dc_ac": 1.496,
+      "max_active_power_kw": 990.0,
+      "g99_type": "A",
+      "at_lv_panel_mwh": 1180.4035448573757,
+      "hourly_clipping_mwh": 1.1473642941111883,
+      "subhourly_clipping_mwh": 21.929212278359678,
+      "subhourly_range_mwh": [
+        21.814839875446413,
+        22.042632073447688
+      ],
+      "net_energy_mwh": 1159.6216968731271,
+      "capex_gbp": 817915.7344499999,
+      "npv_base_gbp": 1267761.8452043906
+    },
+    {
+      "inverters": 10,
+      "dc_ac": 1.3464,
+      "max_active_power_kw": 1100.0,
+      "g99_type": "B",
+      "at_lv_panel_mwh": 1182.3425812589182,
+      "hourly_clipping_mwh": 0.0,
+      "subhourly_clipping_mwh": 5.249518484145288,
+      "subhourly_range_mwh": [
+        5.146647788630877,
+        5.306552753105228
+      ],
+      "net_energy_mwh": 1177.093062774773,
+      "capex_gbp": 831441.6231,
+      "npv_base_gbp": 1287101.292082348
+    }
+  ],
+  "export_study": [
+    {
+      "cap_kw": 0,
+      "self_used_mwh": 834.4833803732092,
+      "export_mwh": 0.0,
+      "curtailed_mwh": 50.868176094745635,
+      "npv_gbp": {
+        "low": 563174.0769711264,
+        "base": 974189.1552914877,
+        "high": 1247985.4711148795
+      }
+    },
+    {
+      "cap_kw": 100,
+      "self_used_mwh": 834.4833803732092,
+      "export_mwh": 26.16344518200725,
+      "curtailed_mwh": 24.704730912738388,
+      "npv_gbp": {
+        "low": 569179.6322072443,
+        "base": 984298.5066056194,
+        "high": 1264000.2850778608
+      }
+    },
+    {
+      "cap_kw": 200,
+      "self_used_mwh": 834.4833803732092,
+      "export_mwh": 40.36522606917157,
+      "curtailed_mwh": 10.502950025574064,
+      "npv_gbp": {
+        "low": 572439.5079222269,
+        "base": 989785.9640591741,
+        "high": 1272693.2869844816
+      }
+    },
+    {
+      "cap_kw": 300,
+      "self_used_mwh": 834.4833803732092,
+      "export_mwh": 47.65159718107243,
+      "curtailed_mwh": 3.2165789136732075,
+      "npv_gbp": {
+        "low": 574112.0209983514,
+        "base": 992601.3610706502,
+        "high": 1277153.3218541471
+      }
+    },
+    {
+      "cap_kw": 400,
+      "self_used_mwh": 834.4833803732092,
+      "export_mwh": 50.357293303332625,
+      "curtailed_mwh": 0.51088279141302,
+      "npv_gbp": {
+        "low": 574733.0862824281,
+        "base": 993646.8209655122,
+        "high": 1278809.4959450178
+      }
+    },
+    {
+      "cap_kw": null,
+      "self_used_mwh": 834.4833803732092,
+      "export_mwh": 50.868176094745635,
+      "curtailed_mwh": 0.0,
+      "npv_gbp": {
+        "low": 574850.3542798827,
+        "base": 993844.2220945612,
+        "high": 1279122.2106048972
+      }
+    }
+  ],
+  "export_study_full_roof": [
+    {
+      "cap_kw": 0,
+      "self_used_mwh": 1076.7934521982963,
+      "export_mwh": 0.0,
+      "curtailed_mwh": 103.6100926590791,
+      "npv_gbp": {
+        "low": 707062.9098770513,
+        "base": 1228408.331441093,
+        "high": 1575700.8353534886
+      }
+    },
+    {
+      "cap_kw": 100,
+      "self_used_mwh": 1076.7934521982963,
+      "export_mwh": 39.97815568442389,
+      "curtailed_mwh": 63.63193697465522,
+      "npv_gbp": {
+        "low": 716083.4820319489,
+        "base": 1243592.961235171,
+        "high": 1599755.6944332165
+      }
+    },
+    {
+      "cap_kw": 200,
+      "self_used_mwh": 1076.7934521982963,
+      "export_mwh": 67.96385863451262,
+      "curtailed_mwh": 35.646234024566496,
+      "npv_gbp": {
+        "low": 722398.1068175335,
+        "base": 1254222.5796242382,
+        "high": 1616594.6938614412
+      }
+    },
+    {
+      "cap_kw": 300,
+      "self_used_mwh": 1076.7934521982963,
+      "export_mwh": 85.74671842637329,
+      "curtailed_mwh": 17.863374232705812,
+      "npv_gbp": {
+        "low": 726410.58731161,
+        "base": 1260976.9217892669,
+        "high": 1627294.6418456458
+      }
+    },
+    {
+      "cap_kw": 400,
+      "self_used_mwh": 1076.7934521982963,
+      "export_mwh": 95.73135391399565,
+      "curtailed_mwh": 7.878738745083468,
+      "npv_gbp": {
+        "low": 728663.4957641013,
+        "base": 1264769.3176842942,
+        "high": 1633302.3977189558
+      }
+    },
+    {
+      "cap_kw": null,
+      "self_used_mwh": 1076.7934521982963,
+      "export_mwh": 103.6100926590791,
+      "curtailed_mwh": 0.0,
+      "npv_gbp": {
+        "low": 730441.2348849509,
+        "base": 1267761.8452043906,
+        "high": 1638043.0353745546
+      }
+    }
+  ],
+  "sensitivity": [
+    {
+      "factor": "Import price, -20 % / +20 %",
+      "low_npv": 674393.8133282524,
+      "high_npv": 1313294.6308608698,
+      "swing": 638900.8175326174
+    },
+    {
+      "factor": "Discount rate, 10 % / 6 %",
+      "low_npv": 753810.4252378743,
+      "high_npv": 1313118.9093577107,
+      "swing": 559308.4841198365
+    },
+    {
+      "factor": "Avoidable share, 0.70 / 0.95",
+      "low_npv": 711976.2143595826,
+      "high_npv": 1181756.2272512135,
+      "swing": 469780.0128916309
+    },
+    {
+      "factor": "Import price growth, 0 % / 3 %",
+      "low_npv": 748500.7602219807,
+      "high_npv": 1142051.3721811383,
+      "swing": 393550.6119591575
+    },
+    {
+      "factor": "Energy yield, -10 % / +10 %",
+      "low_npv": 844369.2151360651,
+      "high_npv": 1141004.3035006972,
+      "swing": 296635.0883646321
+    },
+    {
+      "factor": "Capital cost, +20 % / -20 %",
+      "low_npv": 892807.342971228,
+      "high_npv": 1094881.1012178946,
+      "swing": 202073.75824666664
+    },
+    {
+      "factor": "Weekday-only plant with little weekend base load / base",
+      "low_npv": 792333.0353610938,
+      "high_npv": 993844.2220945612,
+      "swing": 201511.1867334674
+    },
+    {
+      "factor": "Demand, -50 % / +25 %",
+      "low_npv": 859161.18875156,
+      "high_npv": 1020514.5078723435,
+      "swing": 161353.31912078348
+    },
+    {
+      "factor": "Operating cost, +50 % / -50 %",
+      "low_npv": 938611.3707135618,
+      "high_npv": 1049077.0734755604,
+      "swing": 110465.70276199863
+    },
+    {
+      "factor": "Year-1 tax relief, 50 % only / full",
+      "low_npv": 917762.2348028945,
+      "high_npv": 993844.2220945612,
+      "swing": 76081.98729166668
+    },
+    {
+      "factor": "Export price, 0 p / 10 p",
+      "low_npv": 974189.1552914877,
+      "high_npv": 1013110.0796540097,
+      "swing": 38920.92436252197
+    }
+  ],
+  "sensitivity_full_roof": [
+    {
+      "factor": "Import price, -20 % / +20 %",
+      "low_npv": 862560.1462602321,
+      "high_npv": 1672963.544148549,
+      "swing": 810403.3978883169
+    },
+    {
+      "factor": "Discount rate, 10 % / 6 %",
+      "low_npv": 964452.181014689,
+      "high_npv": 1671128.547275707,
+      "swing": 706676.3662610179
+    },
+    {
+      "factor": "Avoidable share, 0.70 / 0.95",
+      "low_npv": 910230.9343713097,
+      "high_npv": 1506115.7857597782,
+      "swing": 595884.8513884685
+    },
+    {
+      "factor": "Import price growth, 0 % / 3 %",
+      "low_npv": 956559.9032205375,
+      "high_npv": 1455752.8051868046,
+      "swing": 499192.90196626715
+    },
+    {
+      "factor": "Energy yield, -10 % / +10 %",
+      "low_npv": 1079911.9637410622,
+      "high_npv": 1452911.4612770183,
+      "swing": 372999.4975359561
+    },
+    {
+      "factor": "Demand, -50 % / +25 %",
+      "low_npv": 1001760.4488428392,
+      "high_npv": 1310573.3568328272,
+      "swing": 308812.907989988
+    },
+    {
+      "factor": "Weekday-only plant with little weekend base load / base",
+      "low_npv": 1014111.9998157591,
+      "high_npv": 1267761.8452043906,
+      "swing": 253649.84538863145
+    },
+    {
+      "factor": "Capital cost, +20 % / -20 %",
+      "low_npv": 1142045.1675018906,
+      "high_npv": 1393478.5229068906,
+      "swing": 251433.35540500004
+    },
+    {
+      "factor": "Operating cost, +50 % / -50 %",
+      "low_npv": 1187423.1522865738,
+      "high_npv": 1348100.5381222076,
+      "swing": 160677.38583563385
+    },
+    {
+      "factor": "Year-1 tax relief, 50 % only / full",
+      "low_npv": 1173095.6722356407,
+      "high_npv": 1267761.8452043906,
+      "swing": 94666.17296874989
+    },
+    {
+      "factor": "Export price, 0 p / 10 p",
+      "low_npv": 1228408.331441093,
+      "high_npv": 1306336.0814674252,
+      "swing": 77927.75002633221
+    }
+  ],
+  "combined_stress": {
+    "description": "low tariff case, capital cost +20 %, yield -10 %, demand -50 %, half the year-1 tax relief",
+    "npv_gbp": 190181.3550820777,
+    "irr": 0.10834097143940465,
+    "payback_years": 8.715834635344708
+  },
+  "combined_stress_full_roof": {
+    "description": "low tariff case, capital cost +20 %, yield -10 %, demand -50 %, half the year-1 tax relief",
+    "npv_gbp": 192382.8435127188,
+    "irr": 0.10330072767259046,
+    "payback_years": 9.039217041456615
+  },
+  "error_hunt": [
+    {
+      "test": "as designed",
+      "self_consumption": 0.9425446584205708,
+      "npv_base_gbp": 993844.2220945612
+    },
+    {
+      "test": "demand shifted 1 h later",
+      "self_consumption": 0.9425131255706569,
+      "npv_base_gbp": 993801.5731616907
+    },
+    {
+      "test": "demand shifted 1 h earlier",
+      "self_consumption": 0.9423396161719523,
+      "npv_base_gbp": 993566.8975545679
+    },
+    {
+      "test": "demand x 0.50",
+      "self_consumption": 0.842965616450254,
+      "npv_base_gbp": 859161.18875156
+    },
+    {
+      "test": "demand x 0.25",
+      "self_consumption": 0.6116798722475932,
+      "npv_base_gbp": 546341.6939878579
+    }
+  ]
+}
