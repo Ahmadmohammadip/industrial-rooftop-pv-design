@@ -74,7 +74,7 @@ The study takes about 40 seconds. `python 06_source_code\build_all.py` rebuilds 
 - The inverter maker has not confirmed 1.5 times DC loading, and 990 kW leaves only 10 kW below the Type B limit.
 - Cable grouping factors and the building voltage limit come from secondary sources. Earth-fault disconnection is not checked.
 - The model loses too much to glass reflection and leaves out weak-light efficiency. PVsyst shows the two nearly cancel.
-- AutoCAD has not been run. Drawings are DXF and PDF.
+- Drawings are DXF and PDF, made with Python. AutoCAD Electrical 2027 opened all six and its audit found no errors ([record](09_validation/AUTOCAD.md)). DWG files are not included yet.
 
 ## Files
 

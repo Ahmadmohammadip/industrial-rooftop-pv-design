@@ -3,7 +3,7 @@
 | Software | Status |
 |---|---|
 | PVsyst 8.1.8 | Run on 30 December 2026 for both designs. Reports: `08_reports/PVsyst_report_south.pdf`, `PVsyst_report_full_roof.pdf` |
-| AutoCAD | Not run |
+| AutoCAD Electrical 2027 | Run on 31 December 2026: six drawings opened and audited, no errors. Record: `09_validation/AUTOCAD.md`. The A1 plot comparison below is still open |
 
 ## PVsyst inputs
 
